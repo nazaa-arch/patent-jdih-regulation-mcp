@@ -1,0 +1,41 @@
+{
+  "patents": [
+    {
+      "publication_number": "IDP000091204",
+      "title": "Sistem Deteksi Dini Kualitas Air Tambak Udang Berbasis Sensor IoT dan Edge AI",
+      "abstract": "Perangkat pemantauan oksigen terlarut, salinitas, dan amonia pada tambak udang vaname menggunakan mikrokontroler hemat daya dan model klasifikasi lokal.",
+      "jurisdiction": "ID",
+      "filing_date": "2024-01-19",
+      "publication_date": "2025-02-10",
+      "status": "Published",
+      "assignees": ["PT Akuakultur Digital Indonesia"],
+      "inventors": ["Bagas Setiawan", "Fitri Handayani"],
+      "ipc_classes": ["G01N33/18", "A01K61/80", "G06N20/00"],
+      "claims": [
+        "1. Pelampung sensor akuakultur bertenaga surya dengan modul inferensi edge untuk memprediksi penurunan oksigen terlarut."
+      ],
+      "technical_domains": ["aquaculture", "iot", "artificial intelligence", "hardware"]
+    }
+  ],
+  "regulations": [
+    {
+      "reg_type": "PP",
+      "reg_number": "71",
+      "year": 2019,
+      "title": "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik",
+      "ministry_agency": "Kementerian Komunikasi dan Informatika",
+      "status": "Berlaku",
+      "enacted_date": "2019-10-10",
+      "summary": "Mengatur klasifikasi penyelenggara sistem elektronik publik dan privat, keandalan sistem elektronik, serta tata kelola pusat data.",
+      "subjects": ["sistem elektronik", "transaksi elektronik", "iot", "keamanan siber"],
+      "articles": [
+        {
+          "article_number": "Pasal 3",
+          "heading": "Prinsip Keandalan dan Keamanan Sistem Elektronik",
+          "text": "Setiap Penyelenggara Sistem Elektronik wajib menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya.",
+          "keywords": ["sistem elektronik", "keamanan siber", "iot", "fintech"]
+        }
+      ]
+    }
+  ]
+}
