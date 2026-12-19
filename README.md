@@ -1,5 +1,7 @@
 # Patent & JDIH Regulation MCP Connector
 
+[![CI](https://github.com/nazaa-arch/patent-jdih-regulation-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/patent-jdih-regulation-mcp/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 **Patent & JDIH Regulation MCP Connector** (`patent-jdih-regulation-mcp`) is an open-source Model Context Protocol (MCP) connector that indexes patent disclosures (DJKI, WIPO, USPTO) alongside Indonesian legal regulations from **JDIH** (*Jaringan Dokumentasi dan Informasi Hukum*) for structured AI assistant queries.
 
 Inspired by enterprise IP connector patterns (such as Clarivate's IPOne MCP connector for legal AI workflows), this repository bridges technical patent intelligence (claims, IPC codes, assignees, legal status) with Indonesian statutory compliance (UU Paten, UU PDP, Permen, PP) in a single structured MCP server.
