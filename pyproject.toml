@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "patent-jdih-regulation-mcp"
-version = "0.1.0"
+version = "1.0.0"
 description = "MCP connector indexing patent disclosures and Indonesian JDIH regulations for structured AI assistant queries."
 readme = "README.md"
 license = { text = "MIT" }
